@@ -1,0 +1,9 @@
+adaptive-timeout:
+  profiles:
+    userOnboarding:
+      overallBudgetMillis: 28000
+      minThresholdMillis: 2000
+      downstreams:
+        - user-service
+        - order-service
+        - inventory-service
